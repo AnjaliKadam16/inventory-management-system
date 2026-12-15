@@ -1,0 +1,6 @@
+{
+  "name": "Inventory Management System",
+  "description": "Mobile-first full-stack Inventory Management System with product tracking, stock-in and stock-out validation, supplier management, stock history, and CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
